@@ -32,3 +32,5 @@ Output: one 1024x1024 PNG, well under the 1 MiB cap.
 ## License
 
 MIT
+
+[Bounty page](https://make.fun/bounty/u-bryanphan-deny-everything-the-golden-retriever-sofa-a1738a9f)
